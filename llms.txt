@@ -1,0 +1,15 @@
+# TSY.Microglow 工具箱
+
+> TSY 微光創作室（TSY.Microglow）的免費實用工具下載與使用中心，提供免安裝／安裝版 Windows 離線桌面軟體與 PWA 網頁比價工具，版本與 SHA-256 校驗資訊自動同步 GitHub Releases。
+
+## 工具清單
+
+- [PDF 工坊](https://tsy3991.github.io/TSY.Microglow-Tools/tools/pdf-workshop/): 離線 Windows PDF 工具（x64／ARM64 安裝版與免安裝版），提供整理頁面、合併、拆分、塗黑遮蔽、壓縮、頁碼、浮水印、圖片與 PDF 互轉、加解密等 20 項功能。
+- [PhotoConverter 照片轉檔工具](https://tsy3991.github.io/TSY.Microglow-Tools/tools/photo-converter/): Windows 批次照片轉檔工具，支援 HEIC／HEIF／JPG／PNG／WebP／AVIF／TIFF／BMP／GIF／ICO 轉換與 PDF 合併、浮水印、長圖拼接與解碼驗證。
+- [媒體轉檔工具](https://tsy3991.github.io/TSY.Microglow-Tools/tools/car-media-converter/): Windows 影音轉檔工具，支援 MP3／MP4 等多格式批次轉檔、來源分析、自動建議設定與 Real-ESRGAN AI 畫質放大。
+- [隨身硬碟同步備份工具](https://tsy3991.github.io/TSY.Microglow-Tools/tools/portable-backup-tool/): Windows 隨身硬碟／行動硬碟自動備份工具，支援保守同步與鏡像同步，刪除檔案先隔離 30 天再清除。
+- [PriceRadar 價格雷達](https://tsy3991.github.io/TSY.Microglow-Tools/tools/price-radar/): 網頁／PWA 商品條碼掃描比價工具，社群回報各賣場價格與特價檔期，一鍵比較購物清單最划算買法。
+
+## 相關站點
+
+- [TSY 微光創作室主入口](https://tsy3991.github.io/TSY.Microglow-Website/)
