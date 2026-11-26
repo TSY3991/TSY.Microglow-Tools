@@ -1,5 +1,8 @@
 /* Visual layer only; existing layout, product imagery and download/app logic are retained. */
-html:root { --microglow-style-version: 20261114c; --radius: 14px; --radius-card: 24px; --radius-control: 14px; }
+html:root { --microglow-style-version: 20261126a; --radius: 14px; --radius-card: 24px; --radius-control: 14px; }
+html, body { overflow-x: clip; max-width: 100%; }
+a, button, input, select, textarea, summary, label { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+button:active, .primary-link:active, .download-button:active, .back-link:active { transform: scale(0.97); }
 body:has(.lobby-shell, .detail-shell) { background: radial-gradient(ellipse at 12% 5%, rgba(181, 140, 66, .07), transparent 45%), radial-gradient(ellipse at 90% 20%, rgba(10, 136, 126, .07), transparent 50%), linear-gradient(#f5f6ed, #f9f8f0); }
 :is(.lobby-hero, .detail-hero, .detail-section, .tool-card, .download-card) { border-color: #c5d9cb; border-radius: 24px; box-shadow: 0 4px 16px rgba(23, 62, 55, 0.06), 0 1px 3px rgba(23, 62, 55, 0.04); }
 :is(.lobby-hero, .detail-hero)::before { background-image: linear-gradient(90deg, rgba(10,136,126,.025) 1px, transparent 1px), linear-gradient(rgba(10,136,126,.025) 1px, transparent 1px); }
