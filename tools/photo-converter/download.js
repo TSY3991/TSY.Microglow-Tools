@@ -226,7 +226,7 @@
         statusEl.hidden = false;
         statusEl.classList.add("is-error");
       }
-      if (downloadsEl) downloadsEl.innerHTML = "";
+      if (downloadsEl) downloadsEl.replaceChildren();
       if (shaEl) shaEl.textContent = "無法載入，請前往 GitHub Releases 頁面查看 SHA256.txt。";
       if (notesEl) notesEl.innerHTML = "<p>無法載入更新說明。</p>";
     }
